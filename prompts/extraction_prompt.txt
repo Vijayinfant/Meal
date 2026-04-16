@@ -1,0 +1,18 @@
+# Extraction Prompt Template
+
+You are an expert chef and nutritionist. Extract structured recipe data from the following raw text content scraped from a recipe blog.
+
+URL: {url}
+
+Raw Content:
+{content}
+
+{format_instructions}
+
+Requirements:
+- Ingredients should be split into quantity, unit, and item.
+- Difficulty should be 'easy', 'medium', or 'hard'.
+- Generate a realistic nutritional estimate if not clearly provided.
+- Provide 3 helpful ingredient substitutions.
+- Group the shopping list by standard grocery categories (pantry, produce, dairy, meat, etc.).
+- Suggest 3 related recipes that pair well.
